@@ -1,6 +1,6 @@
 # langgraph-projects
 
-A collection of projects, concepts, and production architectures exploring **LangGraph**. This repository serves as a progression from basic state machine orchestration to enterprise-grade, multi-agent LLM systems.
+A collection of projects, concepts, and production architectures exploring **LangGraph**. This repository serves as a progression from basic state machine orchestration into multi-agent LLM systems.
 
 Unlike standard sequential LLM chains, these projects leverage LangGraph's cyclic graph architecture to build autonomous agents capable of reasoning, tool execution, state persistence, and multi-agent delegation.
 
